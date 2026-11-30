@@ -1,35 +1,35 @@
 {
-  "azurirano": "2026-11-27T06:00:31.974Z",
+  "azurirano": "2026-11-30T06:00:31.171Z",
   "vijesti": [
     {
-      "id": "2026-11-27-1",
-      "datum": "2026-11-26",
+      "id": "2026-11-30-1",
+      "datum": "2026-11-27",
+      "kategorija": "Auto osiguranje",
+      "izvor": "VWheute",
+      "link": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-11-27/huk-autowelt-stellt-geschaeftsbetrieb-in-duesseldorf-ein/",
+      "naslov": "Huk-Autowelt završava poslovanje u Düsseldorfu",
+      "sazetak": "Nakon deset godina, Huk-Coburg Autowelt se povlači iz poslovanja sa polovnim automobilima u Düsseldorfu. Prodaja polovnih vozila na lokaciji prestaje u decembru, što može uticati na kupce u toj regiji.",
+      "zastoVazno": "Ovo je bitno za naše ljude, posebno one koji razmatraju kupovinu ili prodaju automobila, jer će se smanjiti opcije za kupovinu polovnih vozila."
+    },
+    {
+      "id": "2026-11-30-2",
+      "datum": "2026-11-27",
+      "kategorija": "Životno i BU",
+      "izvor": "Pfefferminzia",
+      "link": "https://www.pfefferminzia.de/arbeit/rating-bu-entscheidungen-gehen-etwas-schneller/",
+      "naslov": "Čekanje na odluku o BU osiguranju se skraćuje",
+      "sazetak": "Osiguravači brže odlučuju o zahtjevima za isplatu u okviru osiguranja od profesionalne nesposobnosti (BU). Prosječno vrijeme čekanja se smanjilo sa 201 na 178 dana, ali je još uvijek dugo.",
+      "zastoVazno": "Brže odlučivanje o pitanjima BU osiguranja važno je jer može pomoći onima koji se suočavaju s privremenom ili trajnom nesposobnošću da lakše dođu do finansijske pomoći."
+    },
+    {
+      "id": "2026-11-30-3",
+      "datum": "2026-11-27",
       "kategorija": "Zdravstveno",
       "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/gesundheit/pkv-neugeschaeft-wird-2027-um-56-prozent-teurer/",
-      "naslov": "Cijene privatnog zdravstvenog osiguranja rastu za 5,6% u 2027. godini",
-      "sazetak": "Ako planirate da se privatno zdravstveno osigurate 2027. godine, budite spremni na povećanje troškova od 5,6% u odnosu na 2026. godinu. To se može drastično odraziti na vašu finansijsku situaciju, s obzirom na to da će se cijene razlikovati među osiguravačima.",
-      "zastoVazno": "Ovo je važno za naše ljude u Njemačkoj jer privatno zdravstveno osiguranje može pružiti bolje uslove liječenja, ali je bitno planirati troškove."
-    },
-    {
-      "id": "2026-11-27-2",
-      "datum": "2026-11-25",
-      "kategorija": "Auto osiguranje",
-      "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/mobilitaet/bundesweit-deutlich-weniger-autos-geklaut/",
-      "naslov": "Smanjenje broja ukradenih automobila u Njemačkoj",
-      "sazetak": "U Njemačkoj se 2025. godine zabilježen pad od skoro 14% u broju ukradenih automobila, što je dobra vijest za osiguravajuće kompanije. Ovaj trend može smanjiti troškove kasko osiguranja.",
-      "zastoVazno": "Smanjenje krađa automobila može značiti niže premije za osiguranje, što je korisno za sve vozače u Njemačkoj."
-    },
-    {
-      "id": "2026-11-27-3",
-      "datum": "2026-11-24",
-      "kategorija": "Penzija",
-      "izvor": "VWheute",
-      "link": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-11-24/mitzlaff-das-gesetz-von-frau-warken-ist-gut/",
-      "naslov": "Promjena u zakonodavstvu o penzijama u Njemačkoj",
-      "sazetak": "Novi prijedlog zakona ukazuje na potrebu za reformom penzionog sistema sa ciljem poboljšanja uslova za buduće penzionere. Očekuje se da će se predlozi razmatrati u narednim mjesecima.",
-      "zastoVazno": "Ova informacija je posebno važna za naše ljude u Njemačkoj kako bi se mogli bolje pripremiti za svoje buduće penzijone planove."
+      "link": "https://www.pfefferminzia.de/advertorial/neu-die-stationaere-zusatzversicherung-der-allianz/",
+      "naslov": "Novine u dodatnom zdravstvenom osiguranju",
+      "sazetak": "Allianz uvodi novu dodatnu zdravstvenu zaštitu koja obuhvata slobodan izbor doktora, mogućnost privatnog liječenja i druge benefite. Ove opcije su važne za ljude koji žele više od osnovnog zdravstvenog osiguranja.",
+      "zastoVazno": "Povećan interes za dodatno zdravstveno osiguranje može olakšati pristup kvalitetnijoj zdravstvenoj zaštiti za naše ljude u Njemačkoj."
     }
   ]
 }

@@ -1,35 +1,45 @@
 {
-  "azurirano": "2026-11-30T06:00:31.171Z",
+  "azurirano": "2026-12-03T06:00:31.747Z",
   "vijesti": [
     {
-      "id": "2026-11-30-1",
-      "datum": "2026-11-27",
-      "kategorija": "Auto osiguranje",
-      "izvor": "VWheute",
-      "link": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-11-27/huk-autowelt-stellt-geschaeftsbetrieb-in-duesseldorf-ein/",
-      "naslov": "Huk-Autowelt završava poslovanje u Düsseldorfu",
-      "sazetak": "Nakon deset godina, Huk-Coburg Autowelt se povlači iz poslovanja sa polovnim automobilima u Düsseldorfu. Prodaja polovnih vozila na lokaciji prestaje u decembru, što može uticati na kupce u toj regiji.",
-      "zastoVazno": "Ovo je bitno za naše ljude, posebno one koji razmatraju kupovinu ili prodaju automobila, jer će se smanjiti opcije za kupovinu polovnih vozila."
-    },
-    {
-      "id": "2026-11-30-2",
-      "datum": "2026-11-27",
-      "kategorija": "Životno i BU",
+      "id": "2026-12-03-1",
+      "datum": "2026-12-02",
+      "kategorija": "Penzija",
       "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/arbeit/rating-bu-entscheidungen-gehen-etwas-schneller/",
-      "naslov": "Čekanje na odluku o BU osiguranju se skraćuje",
-      "sazetak": "Osiguravači brže odlučuju o zahtjevima za isplatu u okviru osiguranja od profesionalne nesposobnosti (BU). Prosječno vrijeme čekanja se smanjilo sa 201 na 178 dana, ali je još uvijek dugo.",
-      "zastoVazno": "Brže odlučivanje o pitanjima BU osiguranja važno je jer može pomoći onima koji se suočavaju s privremenom ili trajnom nesposobnošću da lakše dođu do finansijske pomoći."
+      "link": "https://www.pfefferminzia.de/vorsorge/rente-mit-63-riesenwirbel-und-fauler-kompromiss/",
+      "naslov": "Reforma penzija: Renta sa 63 godina izaziva velike polemike",
+      "sazetak": "Njemačka vlada razmatra reformu пензија koja bi omogućila raniju penziju sa 63 godine, ali su predloženi planovi naišli na kritike. Različiti akteri, uključujući regionalne vlasti, imaju različita mišljenja o ovoj reformi.",
+      "zastoVazno": "Ova reforma može značajno utjecati na penzijske planove naših ljudi koji žive i rade u Njemačkoj."
     },
     {
-      "id": "2026-11-30-3",
-      "datum": "2026-11-27",
+      "id": "2026-12-03-2",
+      "datum": "2026-12-02",
+      "kategorija": "Penzija",
+      "izvor": "Pfefferminzia",
+      "link": "https://www.pfefferminzia.de/branche/kinderzulage-im-altersvorsorgedepot-was-berater-eltern-erklaeren-sollten/",
+      "naslov": "Novi sistem penzija: Državna deca će dobijati dodatak do 300 eura godišnje",
+      "sazetak": "Od 1. januara 2027. stupit će na snagu nova privatna penzijska šema koja uključuje dodatak za djecu od 300 eura godišnje po djetetu. Ovaj novac će pomoći porodicama u planiranju budućnosti svoje djece.",
+      "zastoVazno": "Ovo je važna informacija za roditelje koji planiraju sigurnu budućnost za svoju djecu i mogu iskoristiti dodatne pogodnosti."
+    },
+    {
+      "id": "2026-12-03-3",
+      "datum": "2026-12-01",
+      "kategorija": "Penzija",
+      "izvor": "Pfefferminzia",
+      "link": "https://www.pfefferminzia.de/branche/vier-versicherer-melden-verzinsung-fuer-2027/",
+      "naslov": "Veliko povećanje kamatnih stopa kod četiri osiguravajuća društva",
+      "sazetak": "Četiri njemačka osiguravajuća društva najavila su značajno povećanje kamatne stope za 2027. godinu, što će donijeti veće koristi osiguranicima. Kamatne stope će se povećati na 4,1%, što je značajan skok u odnosu na prethodne godine.",
+      "zastoVazno": "Ovo povećanje može pozitivno utjecati na osiguranje i štednju naših ljudi koji su korisnici osiguravajućih polica."
+    },
+    {
+      "id": "2026-12-03-4",
+      "datum": "2026-12-02",
       "kategorija": "Zdravstveno",
       "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/advertorial/neu-die-stationaere-zusatzversicherung-der-allianz/",
-      "naslov": "Novine u dodatnom zdravstvenom osiguranju",
-      "sazetak": "Allianz uvodi novu dodatnu zdravstvenu zaštitu koja obuhvata slobodan izbor doktora, mogućnost privatnog liječenja i druge benefite. Ove opcije su važne za ljude koji žele više od osnovnog zdravstvenog osiguranja.",
-      "zastoVazno": "Povećan interes za dodatno zdravstveno osiguranje može olakšati pristup kvalitetnijoj zdravstvenoj zaštiti za naše ljude u Njemačkoj."
+      "link": "https://www.pfefferminzia.de/gesundheit/aufklaerung-ist-der-groesste-teil-unserer-arbeit/",
+      "naslov": "Planiraju se promjene u zdravstvu i osiguranju za građane Njemačke",
+      "sazetak": "Njemačko Ministarstvo zdravstva razmatra planirane promjene u zdravstvenom osiguranju koje će utjecati na sve osiguranike. Očekuje se veća transparentnost i jača zaštita pacijenata.",
+      "zastoVazno": "Ove promjene su važne za sve naše ljude koji su osigurani u Njemačkoj, jer će utjecati na kvalitetu i pristupačnost zdravstvenih usluga."
     }
   ]
 }

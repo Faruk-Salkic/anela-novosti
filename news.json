@@ -1,45 +1,35 @@
 {
-  "azurirano": "2026-12-03T06:00:31.747Z",
+  "azurirano": "2026-12-06T06:00:31.318Z",
   "vijesti": [
     {
-      "id": "2026-12-03-1",
-      "datum": "2026-12-02",
-      "kategorija": "Penzija",
-      "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/vorsorge/rente-mit-63-riesenwirbel-und-fauler-kompromiss/",
-      "naslov": "Reforma penzija: Renta sa 63 godina izaziva velike polemike",
-      "sazetak": "Njemačka vlada razmatra reformu пензија koja bi omogućila raniju penziju sa 63 godine, ali su predloženi planovi naišli na kritike. Različiti akteri, uključujući regionalne vlasti, imaju različita mišljenja o ovoj reformi.",
-      "zastoVazno": "Ova reforma može značajno utjecati na penzijske planove naših ljudi koji žive i rade u Njemačkoj."
+      "id": "2026-12-06-1",
+      "datum": "2026-12-05",
+      "kategorija": "Životno i BU",
+      "izvor": "VWheute",
+      "link": "https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-05/rv-und-presseversorgungswerk-erhoehen-verzinsung-lv-1871-haelt-konstant/",
+      "naslov": "R+V i Presseversorgungswerk povećavaju kamate za 2027.",
+      "sazetak": "Osiguravatelj R+V životno osiguranje povećava učešće u dobiti za 2027. godinu, dok Presseversorgungswerk očekuje još veći prinos. Ipak, LV 1871 zadržava trenutne kamate bez promjena.",
+      "zastoVazno": "Ovo je važno za one koji planiraju da uštede kroz životno osiguranje, jer promjena kamata direktno utiče na buduće isplate osiguranicima."
     },
     {
-      "id": "2026-12-03-2",
-      "datum": "2026-12-02",
+      "id": "2026-12-06-2",
+      "datum": "2026-12-04",
       "kategorija": "Penzija",
-      "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/branche/kinderzulage-im-altersvorsorgedepot-was-berater-eltern-erklaeren-sollten/",
-      "naslov": "Novi sistem penzija: Državna deca će dobijati dodatak do 300 eura godišnje",
-      "sazetak": "Od 1. januara 2027. stupit će na snagu nova privatna penzijska šema koja uključuje dodatak za djecu od 300 eura godišnje po djetetu. Ovaj novac će pomoći porodicama u planiranju budućnosti svoje djece.",
-      "zastoVazno": "Ovo je važna informacija za roditelje koji planiraju sigurnu budućnost za svoju djecu i mogu iskoristiti dodatne pogodnosti."
+      "izvor": "VWheute",
+      "link": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-04/erste-versicherer-knuepfen-altersvorsorgedepot-an-altersgrenzen/",
+      "naslov": "Altersvorsorgedepot: Neki osiguravači određuju starosne granice",
+      "sazetak": "Od 2027. godine, novo depozitar za penzijsko osiguranje imaće šire mogućnosti, ali neki osiguravači uvode starosne granice za zaključivanje ugovora. Ove granice uključuju najviše starosne dobi i minimalne rokove.",
+      "zastoVazno": "Važno je za starije osiguratelje koji planiraju da se osiguraju za penziju, jer ograničenja mogu smanjiti njihove mogućnosti za ulaganje i štednju."
     },
     {
-      "id": "2026-12-03-3",
-      "datum": "2026-12-01",
-      "kategorija": "Penzija",
-      "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/branche/vier-versicherer-melden-verzinsung-fuer-2027/",
-      "naslov": "Veliko povećanje kamatnih stopa kod četiri osiguravajuća društva",
-      "sazetak": "Četiri njemačka osiguravajuća društva najavila su značajno povećanje kamatne stope za 2027. godinu, što će donijeti veće koristi osiguranicima. Kamatne stope će se povećati na 4,1%, što je značajan skok u odnosu na prethodne godine.",
-      "zastoVazno": "Ovo povećanje može pozitivno utjecati na osiguranje i štednju naših ljudi koji su korisnici osiguravajućih polica."
-    },
-    {
-      "id": "2026-12-03-4",
-      "datum": "2026-12-02",
-      "kategorija": "Zdravstveno",
-      "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/gesundheit/aufklaerung-ist-der-groesste-teil-unserer-arbeit/",
-      "naslov": "Planiraju se promjene u zdravstvu i osiguranju za građane Njemačke",
-      "sazetak": "Njemačko Ministarstvo zdravstva razmatra planirane promjene u zdravstvenom osiguranju koje će utjecati na sve osiguranike. Očekuje se veća transparentnost i jača zaštita pacijenata.",
-      "zastoVazno": "Ove promjene su važne za sve naše ljude koji su osigurani u Njemačkoj, jer će utjecati na kvalitetu i pristupačnost zdravstvenih usluga."
+      "id": "2026-12-06-3",
+      "datum": "2026-12-04",
+      "kategorija": "Opšte",
+      "izvor": "VWheute",
+      "link": "https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-04/259-mio-pfund-schadenpotenzial-so-versichern-britische-makler-den-weihnachtsmann/",
+      "naslov": "Novo istraživanje: Božićni šoping donosi osiguranje za poklone",
+      "sazetak": "Britanski osiguravači izračunali su potencijalne troškove poklona za Božić, ukazujući na važnost osiguravanja dragocjenosti tokom praznika. Ovaj trend se može primijeniti i na tržištu osiguranja u Njemačkoj.",
+      "zastoVazno": "Za naše ljude važno je znati o mogućnostima osiguranja poklona, jer pokloni često imaju sentimentalnu ili finansijsku vrijednost."
     }
   ]
 }

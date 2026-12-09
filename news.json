@@ -1,35 +1,35 @@
 {
-  "azurirano": "2026-12-06T06:00:31.318Z",
+  "azurirano": "2026-12-09T06:00:30.793Z",
   "vijesti": [
     {
-      "id": "2026-12-06-1",
-      "datum": "2026-12-05",
+      "id": "2026-12-09-1",
+      "datum": "2026-12-09",
       "kategorija": "Životno i BU",
       "izvor": "VWheute",
-      "link": "https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-05/rv-und-presseversorgungswerk-erhoehen-verzinsung-lv-1871-haelt-konstant/",
-      "naslov": "R+V i Presseversorgungswerk povećavaju kamate za 2027.",
-      "sazetak": "Osiguravatelj R+V životno osiguranje povećava učešće u dobiti za 2027. godinu, dok Presseversorgungswerk očekuje još veći prinos. Ipak, LV 1871 zadržava trenutne kamate bez promjena.",
-      "zastoVazno": "Ovo je važno za one koji planiraju da uštede kroz životno osiguranje, jer promjena kamata direktno utiče na buduće isplate osiguranicima."
+      "link": "https://versichernungswirtschaft-heute.de/unternehmen-und-management/2026-12-09/ueberschussbeteiligung-2027-nuernberger-haelt-verzinsung-und-bu-ueberschuesse-stabil/",
+      "naslov": "Überschussbeteiligung 2027: Nürnberger stabilan u osiguravajućim isplatama",
+      "sazetak": "Nürnberger životno osiguranje objavilo je svoju odluku o održavanju stabilnih isplata za 2027. godinu. Ovo je važno za sve koji očekuju redovne isplate iz svojih osiguravajućih ugovora.",
+      "zastoVazno": "Stabilnost u isplatama je ključna za osiguranike, posebno za one koji se oslanjaju na osiguravanje svojih budućih potreba."
     },
     {
-      "id": "2026-12-06-2",
-      "datum": "2026-12-04",
-      "kategorija": "Penzija",
-      "izvor": "VWheute",
-      "link": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-04/erste-versicherer-knuepfen-altersvorsorgedepot-an-altersgrenzen/",
-      "naslov": "Altersvorsorgedepot: Neki osiguravači određuju starosne granice",
-      "sazetak": "Od 2027. godine, novo depozitar za penzijsko osiguranje imaće šire mogućnosti, ali neki osiguravači uvode starosne granice za zaključivanje ugovora. Ove granice uključuju najviše starosne dobi i minimalne rokove.",
-      "zastoVazno": "Važno je za starije osiguratelje koji planiraju da se osiguraju za penziju, jer ograničenja mogu smanjiti njihove mogućnosti za ulaganje i štednju."
+      "id": "2026-12-09-2",
+      "datum": "2026-12-08",
+      "kategorija": "Nekretnine",
+      "izvor": "Pfefferminzia",
+      "link": "https://www.pfefferminzia.de/advertorial/eigenheim-im-winter-ist-der-versicherungsschutz-noch-aktuell/",
+      "naslov": "Eigenheim im Winter: Osiguranje kuće tokom zime",
+      "sazetak": "Zimi je važno provjeriti da li vaša kućna osiguranja pokrivaju sve potencijalne rizike. Mnogi ljudi zaboravljaju na ažuriranje svojih pokrića kada dođe hladno vreme.",
+      "zastoVazno": "Ova informacija je bitna kako bi naši ljudi u Njemačkoj bili sigurni da je njihov dom dobro osiguran u zimskim mjesecima kada može doći do štete."
     },
     {
-      "id": "2026-12-06-3",
-      "datum": "2026-12-04",
+      "id": "2026-12-09-3",
+      "datum": "2026-12-08",
       "kategorija": "Opšte",
       "izvor": "VWheute",
-      "link": "https://versicherungswirtschaft-heute.de/maerkte-und-vertrieb/2026-12-04/259-mio-pfund-schadenpotenzial-so-versichern-britische-makler-den-weihnachtsmann/",
-      "naslov": "Novo istraživanje: Božićni šoping donosi osiguranje za poklone",
-      "sazetak": "Britanski osiguravači izračunali su potencijalne troškove poklona za Božić, ukazujući na važnost osiguravanja dragocjenosti tokom praznika. Ovaj trend se može primijeniti i na tržištu osiguranja u Njemačkoj.",
-      "zastoVazno": "Za naše ljude važno je znati o mogućnostima osiguranja poklona, jer pokloni često imaju sentimentalnu ili finansijsku vrijednost."
+      "link": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-08/manfred-knof-setzt-sein-geld-auf-roboterversicherungen/",
+      "naslov": "Manfred Knof investira u robot-osiguranje",
+      "sazetak": "Bivši direktor Allianz Deutschland, Manfred Knof, ulagaće u robot-osiguranje, pokušavajući da uđe u nove finansijske tehnologije. Ovaj trend može oblikovati budućnost osiguranja.",
+      "zastoVazno": "Razumijevanje novih tehnologija u svijetu osiguranja može pomoći našim ljudima da bolje shvate mogućnosti i rizike koje donosi digitalizacija."
     }
   ]
 }

@@ -1,35 +1,45 @@
 {
-  "azurirano": "2026-12-09T06:00:30.793Z",
+  "azurirano": "2026-12-12T06:00:32.577Z",
   "vijesti": [
     {
-      "id": "2026-12-09-1",
-      "datum": "2026-12-09",
-      "kategorija": "Životno i BU",
+      "id": "2026-12-12-1",
+      "datum": "2026-12-10",
+      "kategorija": "Pravna zaštita",
       "izvor": "VWheute",
-      "link": "https://versichernungswirtschaft-heute.de/unternehmen-und-management/2026-12-09/ueberschussbeteiligung-2027-nuernberger-haelt-verzinsung-und-bu-ueberschuesse-stabil/",
-      "naslov": "Überschussbeteiligung 2027: Nürnberger stabilan u osiguravajućim isplatama",
-      "sazetak": "Nürnberger životno osiguranje objavilo je svoju odluku o održavanju stabilnih isplata za 2027. godinu. Ovo je važno za sve koji očekuju redovne isplate iz svojih osiguravajućih ugovora.",
-      "zastoVazno": "Stabilnost u isplatama je ključna za osiguranike, posebno za one koji se oslanjaju na osiguravanje svojih budućih potreba."
+      "link": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-10/arag-liberalisierung-des-anwaltsmonopols-erwartet/",
+      "naslov": "Arag očekuje liberalizaciju advokatskog monopola u Njemačkoj",
+      "sazetak": "Osiguravajuće kuće za pravnu zaštitu žele direktno savjetovati svoje klijente. Očekuje se promjena zakona koja će to omogućiti. Povećana potražnja za ovim polisama dolazi usred teških uslova na tržištu rada i stanovanju.",
+      "zastoVazno": "Ova promjena može olakšati naše ljudima pristup pravnoj pomoći, što je posebno važno za dijasporu koja se može suočiti s različitim pravnim izazovima."
     },
     {
-      "id": "2026-12-09-2",
-      "datum": "2026-12-08",
+      "id": "2026-12-12-2",
+      "datum": "2026-12-10",
       "kategorija": "Nekretnine",
       "izvor": "Pfefferminzia",
-      "link": "https://www.pfefferminzia.de/advertorial/eigenheim-im-winter-ist-der-versicherungsschutz-noch-aktuell/",
-      "naslov": "Eigenheim im Winter: Osiguranje kuće tokom zime",
-      "sazetak": "Zimi je važno provjeriti da li vaša kućna osiguranja pokrivaju sve potencijalne rizike. Mnogi ljudi zaboravljaju na ažuriranje svojih pokrića kada dođe hladno vreme.",
-      "zastoVazno": "Ova informacija je bitna kako bi naši ljudi u Njemačkoj bili sigurni da je njihov dom dobro osiguran u zimskim mjesecima kada može doći do štete."
+      "link": "https://www.pfefferminzia.de/vorsorge/bafin-warnt-vor-erhoehten-risiken-bei-wohnimmobilienkrediten/",
+      "naslov": "Bafin upozorava na povećane rizike u stambenim kreditima",
+      "sazetak": "Njemačka regulatorna agencija Bafin izražava zabrinutost zbog visokog nivoa zaduženosti pri odobravanju novih stambenih kredita. To uključuje analizu koliko su krediti visoki u odnosu na vrijednost nekretnina.",
+      "zastoVazno": "Važno je za ljude u Njemačkoj da budu svjesni ovih rizika prilikom razmatranja uzimanja stambenih kredita, kako bi izbjegli finansijske poteškoće u budućnosti."
     },
     {
-      "id": "2026-12-09-3",
-      "datum": "2026-12-08",
+      "id": "2026-12-12-3",
+      "datum": "2026-12-10",
+      "kategorija": "Zdravstveno",
+      "izvor": "Pfefferminzia",
+      "link": "https://www.pfefferminzia.de/gesundheit/warum-der-direkte-vergleich-zwischen-pkv-und-gkv-hinkt/",
+      "naslov": "Zašto direktna komparacija PKV i GKV ne funkcioniše",
+      "sazetak": "Statistika pokazuje da se prosječni dodatni doprinos zakonskog zdravstvenog osiguranja stabilizira, dok se privatno zdravstveno osiguranje (PKV) suočava s povećanjem troškova. Mnogi se pitaju zašto dva sistema osiguranja ne mogu biti uspoređena direktno.",
+      "zastoVazno": "Razumijevanje razlika između PKV i GKV je ključno za naše ljude da donesu informirane odluke o svom zdravstvenom osiguranju."
+    },
+    {
+      "id": "2026-12-12-4",
+      "datum": "2026-12-10",
       "kategorija": "Opšte",
-      "izvor": "VWheute",
-      "link": "https://versicherungswirtschaft-heute.de/koepfe-und-positionen/2026-12-08/manfred-knof-setzt-sein-geld-auf-roboterversicherungen/",
-      "naslov": "Manfred Knof investira u robot-osiguranje",
-      "sazetak": "Bivši direktor Allianz Deutschland, Manfred Knof, ulagaće u robot-osiguranje, pokušavajući da uđe u nove finansijske tehnologije. Ovaj trend može oblikovati budućnost osiguranja.",
-      "zastoVazno": "Razumijevanje novih tehnologija u svijetu osiguranja može pomoći našim ljudima da bolje shvate mogućnosti i rizike koje donosi digitalizacija."
+      "izvor": "Pfefferminzia",
+      "link": "https://www.pfefferminzia.de/zuhause/viele-kennen-nicht-den-wert-ihrer-wertsachen/",
+      "naslov": "Mnoge osobe ne znaju vrednost svojih skupocjenih stvari",
+      "sazetak": "Istraživanje pokazuje da 41% Nijemaca nije proverilo vrednost svojih vrednih stvari u poslednje tri godine. Mnogi zanemaruju ovu važnu proveru, što može uticati na njihove osiguravajuće potrebe.",
+      "zastoVazno": "Znanje o vrednosti imovine može pomoći ljudima u Njemačkoj da pravilno osiguraju svoje dragocjenosti, kako bi se zaštitili od finansijskih gubitaka."
     }
   ]
 }
